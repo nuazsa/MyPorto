@@ -39,7 +39,7 @@ export function Hero({ scrollToSection }: HeroProps) {
             {/* Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <a
-                href="https://drive.google.com/file/d/1fme78wNe-1N1IgolE10eD5vgI9rq0Q27/view?usp=sharing"
+                href="https://drive.google.com/file/d/1nkLPfwtQjjJCazag7xxHUQ7ExpvNEEdB/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto"
